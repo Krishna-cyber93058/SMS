@@ -21,3 +21,4 @@ export const COLORS = {
   textMuted: '#64748b',
   textLight: '#94a3b8',
 };
+

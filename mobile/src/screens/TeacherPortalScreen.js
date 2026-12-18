@@ -320,3 +320,4 @@ const styles = StyleSheet.create({
   smallBtn: { backgroundColor: COLORS.dark, borderRadius: 8, paddingHorizontal: 10, paddingVertical: 6 },
   btnText: { color: '#fff', fontSize: 12, fontWeight: '800' },
 });
+

@@ -126,3 +126,4 @@ const styles = StyleSheet.create({
   chkBox: { width: 22, height: 22, borderRadius: 6, borderWidth: 2, borderColor: COLORS.border, alignItems: 'center', justifyContent: 'center' },
   chkBoxDone: { backgroundColor: COLORS.emerald, borderColor: COLORS.emerald },
 });
+

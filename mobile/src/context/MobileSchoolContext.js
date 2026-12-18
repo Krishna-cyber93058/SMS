@@ -355,3 +355,4 @@ export function useMobileSchool() {
   if (!ctx) throw new Error('useMobileSchool must be used inside MobileSchoolProvider');
   return ctx;
 }
+

@@ -58,3 +58,4 @@ npx expo start
 | 12 | Front Desk / Receptionist | `reception@schoolerp.edu.in` | Web Portal |
 | 13 | Peon (Support Staff) | `peon@schoolerp.edu.in` | Android App + Web |
 | 14 | Parent / Guardian | `parent@schoolerp.edu.in` | Android App + Web |
+

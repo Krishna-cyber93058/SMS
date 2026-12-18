@@ -289,3 +289,4 @@ const styles = StyleSheet.create({
   btn: { flex: 1, borderRadius: 10, paddingVertical: 10, alignItems: 'center' },
   btnText: { color: '#fff', fontSize: 12, fontWeight: '800' },
 });
+

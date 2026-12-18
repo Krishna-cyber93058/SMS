@@ -399,3 +399,4 @@ export const MOBILE_SEED_DATA = {
     { id: 'HOL-03', name: 'Holi Vacation', date: '2026-03-04', type: 'Festival' },
   ],
 };
+

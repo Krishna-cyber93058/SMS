@@ -59,3 +59,4 @@ const styles = StyleSheet.create({
   },
   logoutText: { color: '#ffffff', fontSize: 11, fontWeight: '700' },
 });
+

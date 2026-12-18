@@ -105,3 +105,4 @@ const styles = StyleSheet.create({
   alertBtn: { backgroundColor: COLORS.amber, borderRadius: 10, paddingHorizontal: 14, paddingVertical: 10 },
   btnText: { color: '#fff', fontSize: 12, fontWeight: '800' },
 });
+

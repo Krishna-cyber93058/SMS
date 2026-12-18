@@ -274,3 +274,4 @@ const styles = StyleSheet.create({
   btnRow: { flexDirection: 'row', gap: 8, marginTop: 6 },
   btnText: { color: '#fff', fontSize: 12, fontWeight: '800' },
 });
+

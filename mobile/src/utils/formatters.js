@@ -51,3 +51,4 @@ export function calculateDivision(percentage) {
   if (p >= 33) return 'Third Division (III)';
   return 'Needs Improvement';
 }
+
